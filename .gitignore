@@ -1,0 +1,31 @@
+# Environment variables
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Dependencies
+**/node_modules/
+
+# Uploaded/generated files
+server/public/uploads/*
+!server/public/uploads/.gitkeep
+
+# Build output
+client/dist/
+
+# Python
+**/__pycache__/
+**/*.pyc
+
+# Zipped bundles you uploaded for review — don't commit these either
+*.zip
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
